@@ -29,6 +29,34 @@ int sum_atoi(const char *text) {
     return value;
 }
 
+void sum_format_integer(char *buffer, size_t size, int value) {
+    char digits[32];
+    size_t count = 0;
+    unsigned int magnitude;
+
+    if (value < 0) {
+        if (size == 0)
+            return;
+        buffer[0] = (char)0x2D;
+        if (size > 1)
+            buffer[1] = '\0';
+        return;
+    }
+    magnitude = (unsigned int)value;
+    if (magnitude == 0)
+        digits[count++] = (char)SUMSCII_ZERO;
+    while (magnitude != 0) {
+        digits[count++] = (char)(SUMSCII_ZERO + magnitude % 10);
+        magnitude /= 10;
+    }
+    if (size == 0)
+        return;
+    size_t written = 0;
+    while (count > 0 && written + 1 < size)
+        buffer[written++] = digits[--count];
+    buffer[written] = '\0';
+}
+
 const char *sum_strerror(int error) {
     switch (error) {
     case ENOENT:

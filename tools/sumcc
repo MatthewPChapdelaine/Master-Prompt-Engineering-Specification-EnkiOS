@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -71,8 +72,10 @@ def main():
                 continue
             source = path.read_text(encoding="utf-8")
             if path.suffix == ".c":
-                fd, temp_name = tempfile.mkstemp(suffix=".c")
-                with open(fd, "w", encoding="ascii") as stream:
+                fd, temp_name = tempfile.mkstemp(
+                    prefix=".sumcc-", suffix=".c", dir=str(path.parent))
+                os.close(fd)
+                with open(temp_name, "w", encoding="ascii") as stream:
                     stream.write(transpile(source))
                 temporary.append(temp_name)
             else:
@@ -82,8 +85,9 @@ def main():
         return subprocess.run(compile_args, check=False).returncode
     finally:
         for temp_name in temporary:
-            if temp_name.startswith("/tmp/"):
-                Path(temp_name).unlink(missing_ok=True)
+            temp_path = Path(temp_name)
+            if temp_path.name.startswith(".sumcc-"):
+                temp_path.unlink(missing_ok=True)
 
 
 if __name__ == "__main__":

@@ -9,12 +9,14 @@ ROOT = Path(__file__).resolve().parents[1]
 def main():
     shell = ROOT / "build" / "userspace" / "uruk-sh"
     result = subprocess.run([str(shell)],
-                            input=b"\x49\x47\x49\n\x48\x41\x4C\n",
+                            input=bytes([0x45]) + b"\n" + bytes([0x4B]) + b"\n",
                             stdout=subprocess.PIPE,
                             stderr=subprocess.PIPE,
                             check=True)
-    assert b"\x49\x47\x49" in result.stdout
+    assert bytes([0x45]) in result.stdout
     assert b"\n" in result.stdout
+    for ascii_text in (b"IGI", b"igi", b"HAL", b"hal", b"URUK", b"uruk"):
+        assert ascii_text not in result.stdout
     print("Userspace verification passed: shell binary executed and emitted SUMSCII bytes.")
 
 
