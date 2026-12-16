@@ -1,0 +1,11 @@
+set default=0
+set timeout=3
+set root=(hd0,gpt1)
+
+menuentry 'EnkiOS (persistent)' {
+    linux /bzImage root=UUID=ROOTFS_UUID rootwait rw console=tty1
+}
+
+menuentry 'EnkiOS (serial console)' {
+    linux /bzImage root=UUID=ROOTFS_UUID rootwait rw console=ttyS0,115200n8
+}

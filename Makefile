@@ -2,7 +2,7 @@ PYTHON ?= python3
 CC ?= gcc
 BUILD_DIR ?= build
 
-.PHONY: spec test kernel userspace image image-stage clean test-userspace
+.PHONY: spec test kernel userspace image live-image image-stage clean test-userspace
 
 spec:
 	$(PYTHON) tools/generate_phase1.py
@@ -13,6 +13,7 @@ test: spec
 	$(MAKE) userspace
 	$(PYTHON) tests/verify_userspace.py
 	$(PYTHON) tests/verify_image_phase5.py
+	$(PYTHON) tests/verify_installer.py
 
 kernel:
 	$(PYTHON) tools/build_kernel_phase2.py
@@ -30,6 +31,9 @@ test-userspace: userspace
 	$(PYTHON) tests/verify_userspace.py
 
 image: spec userspace
+	$(PYTHON) tools/buildroot_disk_image.py
+
+live-image: spec userspace
 	$(PYTHON) tools/build_image_phase5.py
 
 image-stage: spec userspace
