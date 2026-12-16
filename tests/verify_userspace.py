@@ -15,6 +15,7 @@ def main():
                             check=True)
     assert bytes([0x45]) in result.stdout
     assert b"\n" in result.stdout
+    assert result.stdout.count(bytes([0x4D, 0x20, 0x41, 0x20])) == 2
     for ascii_text in (b"IGI", b"igi", b"HAL", b"hal", b"URUK", b"uruk"):
         assert ascii_text not in result.stdout
     print("Userspace verification passed: shell binary executed and emitted SUMSCII bytes.")

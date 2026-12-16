@@ -21,10 +21,10 @@ int main(void) {
         if (memcmp(command, command_igi, 1) == 0) {
             write(STDOUT_FILENO, result_igi, 1);
             write(STDOUT_FILENO, "\n", 1);
-            continue;
+        } else {
+            write(STDOUT_FILENO, result_unknown, 1);
+            write(STDOUT_FILENO, "\n", 1);
         }
-        write(STDOUT_FILENO, result_unknown, 1);
-        write(STDOUT_FILENO, "\n", 1);
         write(STDOUT_FILENO, prompt, 4);
     }
     return 0;

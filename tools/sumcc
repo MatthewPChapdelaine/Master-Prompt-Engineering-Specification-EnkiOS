@@ -54,6 +54,9 @@ def transpile(source):
 
 def main():
     args = sys.argv[1:]
+    static_link = "--static" in args
+    if static_link:
+        args.remove("--static")
     if "--c-literal-map" in args:
         index = args.index("--c-literal-map")
         args.pop(index)
@@ -81,7 +84,10 @@ def main():
             else:
                 temporary.append(str(path))
         compile_args = ["gcc", "-std=c11", "-Wall", "-Wextra", "-Iinclude",
-                        "-Ilibsumc", "-o", output] + temporary
+                        "-Ilibsumc"]
+        if static_link:
+            compile_args.append("-static")
+        compile_args += ["-o", output] + temporary
         return subprocess.run(compile_args, check=False).returncode
     finally:
         for temp_name in temporary:
