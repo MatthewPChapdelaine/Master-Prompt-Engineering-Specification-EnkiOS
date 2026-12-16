@@ -1,0 +1,90 @@
+#!/usr/bin/env python3
+import json
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+
+def sumscii_unicode_to_byte(char):
+    code = ord(char)
+    if 0x2400 <= code <= 0x241F:
+        return code - 0x2400
+    if 0x12400 <= code <= 0x1240F:
+        return 0x20 + code - 0x12400
+    if 0x12448 <= code <= 0x12451:
+        return 0x30 + code - 0x12448
+    if 0x12460 <= code <= 0x12465:
+        return 0x3A + code - 0x12460
+    if 0x12000 <= code <= 0x120AF:
+        return 0x40 + code - 0x12000
+    if 0x12500 <= code <= 0x1250F:
+        return 0xF0 + code - 0x12500
+    return None
+
+
+def transpile(source):
+    output = []
+    i = 0
+    in_string = False
+    string_quote = None
+    while i < len(source):
+        char = source[i]
+        if char in ('"', "'"):
+            output.append(char)
+            if in_string and char == string_quote:
+                in_string = False
+                string_quote = None
+            elif not in_string:
+                in_string = True
+                string_quote = char
+            i += 1
+            continue
+        byte = sumscii_unicode_to_byte(char)
+        if byte is not None and in_string:
+            output.append(f"\\x{byte:02X}")
+        elif byte is not None:
+            output.append(f"\\x{byte:02X}")
+        else:
+            output.append(char)
+        i += 1
+    return "".join(output)
+
+
+def main():
+    args = sys.argv[1:]
+    if "--c-literal-map" in args:
+        index = args.index("--c-literal-map")
+        args.pop(index)
+        args.pop(index)
+    if "-o" not in args:
+        print("sumcc: missing -o output", file=sys.stderr)
+        return 2
+    out_index = args.index("-o")
+    output = args[out_index + 1]
+    inputs = args[:out_index] + args[out_index + 2:]
+    temporary = []
+    try:
+        for source_path in inputs:
+            path = Path(source_path)
+            if path.suffix not in (".c", ".h"):
+                continue
+            source = path.read_text(encoding="utf-8")
+            if path.suffix == ".c":
+                fd, temp_name = tempfile.mkstemp(suffix=".c")
+                with open(fd, "w", encoding="ascii") as stream:
+                    stream.write(transpile(source))
+                temporary.append(temp_name)
+            else:
+                temporary.append(str(path))
+        compile_args = ["gcc", "-std=c11", "-Wall", "-Wextra", "-Iinclude",
+                        "-Ilibsumc", "-o", output] + temporary
+        return subprocess.run(compile_args, check=False).returncode
+    finally:
+        for temp_name in temporary:
+            if temp_name.startswith("/tmp/"):
+                Path(temp_name).unlink(missing_ok=True)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

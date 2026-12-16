@@ -1,0 +1,1797 @@
+{
+  "encoding": "SUMSCII-8",
+  "code_points": [
+    {
+      "hex_code": "0x00",
+      "unicode_fallback": "\u2400",
+      "sumerian_transliteration": "NUL",
+      "glyph_name": "NUL / Clay Null",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x01",
+      "unicode_fallback": "\u2401",
+      "sumerian_transliteration": "CTRL-01",
+      "glyph_name": "CTRL-01",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x02",
+      "unicode_fallback": "\u2402",
+      "sumerian_transliteration": "CTRL-02",
+      "glyph_name": "CTRL-02",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x03",
+      "unicode_fallback": "\u2403",
+      "sumerian_transliteration": "CTRL-03",
+      "glyph_name": "CTRL-03",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x04",
+      "unicode_fallback": "\u2404",
+      "sumerian_transliteration": "EOT",
+      "glyph_name": "EOT / End of Transmission",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x05",
+      "unicode_fallback": "\u2405",
+      "sumerian_transliteration": "CTRL-05",
+      "glyph_name": "CTRL-05",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x06",
+      "unicode_fallback": "\u2406",
+      "sumerian_transliteration": "CTRL-06",
+      "glyph_name": "CTRL-06",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x07",
+      "unicode_fallback": "\u2407",
+      "sumerian_transliteration": "CTRL-07",
+      "glyph_name": "CTRL-07",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x08",
+      "unicode_fallback": "\u2408",
+      "sumerian_transliteration": "BS",
+      "glyph_name": "BS / Backspace",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x09",
+      "unicode_fallback": "\u2409",
+      "sumerian_transliteration": "TAB",
+      "glyph_name": "TAB / Tabulation",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x0A",
+      "unicode_fallback": "\u240a",
+      "sumerian_transliteration": "LF",
+      "glyph_name": "LF / Line Feed",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x0B",
+      "unicode_fallback": "\u240b",
+      "sumerian_transliteration": "CTRL-0B",
+      "glyph_name": "CTRL-0B",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x0C",
+      "unicode_fallback": "\u240c",
+      "sumerian_transliteration": "CTRL-0C",
+      "glyph_name": "CTRL-0C",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x0D",
+      "unicode_fallback": "\u240d",
+      "sumerian_transliteration": "CR",
+      "glyph_name": "CR / Carriage Return",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x0E",
+      "unicode_fallback": "\u240e",
+      "sumerian_transliteration": "CTRL-0E",
+      "glyph_name": "CTRL-0E",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x0F",
+      "unicode_fallback": "\u240f",
+      "sumerian_transliteration": "CTRL-0F",
+      "glyph_name": "CTRL-0F",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x10",
+      "unicode_fallback": "\u2410",
+      "sumerian_transliteration": "CTRL-10",
+      "glyph_name": "CTRL-10",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x11",
+      "unicode_fallback": "\u2411",
+      "sumerian_transliteration": "CTRL-11",
+      "glyph_name": "CTRL-11",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x12",
+      "unicode_fallback": "\u2412",
+      "sumerian_transliteration": "CTRL-12",
+      "glyph_name": "CTRL-12",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x13",
+      "unicode_fallback": "\u2413",
+      "sumerian_transliteration": "CTRL-13",
+      "glyph_name": "CTRL-13",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x14",
+      "unicode_fallback": "\u2414",
+      "sumerian_transliteration": "CTRL-14",
+      "glyph_name": "CTRL-14",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x15",
+      "unicode_fallback": "\u2415",
+      "sumerian_transliteration": "CTRL-15",
+      "glyph_name": "CTRL-15",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x16",
+      "unicode_fallback": "\u2416",
+      "sumerian_transliteration": "CTRL-16",
+      "glyph_name": "CTRL-16",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x17",
+      "unicode_fallback": "\u2417",
+      "sumerian_transliteration": "CTRL-17",
+      "glyph_name": "CTRL-17",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x18",
+      "unicode_fallback": "\u2418",
+      "sumerian_transliteration": "CTRL-18",
+      "glyph_name": "CTRL-18",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x19",
+      "unicode_fallback": "\u2419",
+      "sumerian_transliteration": "CTRL-19",
+      "glyph_name": "CTRL-19",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x1A",
+      "unicode_fallback": "\u241a",
+      "sumerian_transliteration": "CTRL-1A",
+      "glyph_name": "CTRL-1A",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x1B",
+      "unicode_fallback": "\u241b",
+      "sumerian_transliteration": "ESC",
+      "glyph_name": "ESC / Escape",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x1C",
+      "unicode_fallback": "\u241c",
+      "sumerian_transliteration": "CTRL-1C",
+      "glyph_name": "CTRL-1C",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x1D",
+      "unicode_fallback": "\u241d",
+      "sumerian_transliteration": "CTRL-1D",
+      "glyph_name": "CTRL-1D",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x1E",
+      "unicode_fallback": "\u241e",
+      "sumerian_transliteration": "CTRL-1E",
+      "glyph_name": "CTRL-1E",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x1F",
+      "unicode_fallback": "\u241f",
+      "sumerian_transliteration": "CTRL-1F",
+      "glyph_name": "CTRL-1F",
+      "os_role": "control"
+    },
+    {
+      "hex_code": "0x20",
+      "unicode_fallback": "\ud809\udc00",
+      "sumerian_transliteration": "PUNCT00",
+      "glyph_name": "SUMSCII-Punct-00",
+      "os_role": "punctuation_or_operator"
+    },
+    {
+      "hex_code": "0x21",
+      "unicode_fallback": "\ud809\udc01",
+      "sumerian_transliteration": "PUNCT01",
+      "glyph_name": "SUMSCII-Punct-01",
+      "os_role": "punctuation_or_operator"
+    },
+    {
+      "hex_code": "0x22",
+      "unicode_fallback": "\ud809\udc02",
+      "sumerian_transliteration": "PUNCT02",
+      "glyph_name": "SUMSCII-Punct-02",
+      "os_role": "punctuation_or_operator"
+    },
+    {
+      "hex_code": "0x23",
+      "unicode_fallback": "\ud809\udc03",
+      "sumerian_transliteration": "PUNCT03",
+      "glyph_name": "SUMSCII-Punct-03",
+      "os_role": "punctuation_or_operator"
+    },
+    {
+      "hex_code": "0x24",
+      "unicode_fallback": "\ud809\udc04",
+      "sumerian_transliteration": "PUNCT04",
+      "glyph_name": "SUMSCII-Punct-04",
+      "os_role": "punctuation_or_operator"
+    },
+    {
+      "hex_code": "0x25",
+      "unicode_fallback": "\ud809\udc05",
+      "sumerian_transliteration": "PUNCT05",
+      "glyph_name": "SUMSCII-Punct-05",
+      "os_role": "punctuation_or_operator"
+    },
+    {
+      "hex_code": "0x26",
+      "unicode_fallback": "\ud809\udc06",
+      "sumerian_transliteration": "PUNCT06",
+      "glyph_name": "SUMSCII-Punct-06",
+      "os_role": "punctuation_or_operator"
+    },
+    {
+      "hex_code": "0x27",
+      "unicode_fallback": "\ud809\udc07",
+      "sumerian_transliteration": "PUNCT07",
+      "glyph_name": "SUMSCII-Punct-07",
+      "os_role": "punctuation_or_operator"
+    },
+    {
+      "hex_code": "0x28",
+      "unicode_fallback": "\ud809\udc08",
+      "sumerian_transliteration": "PUNCT08",
+      "glyph_name": "SUMSCII-Punct-08",
+      "os_role": "punctuation_or_operator"
+    },
+    {
+      "hex_code": "0x29",
+      "unicode_fallback": "\ud809\udc09",
+      "sumerian_transliteration": "PUNCT09",
+      "glyph_name": "SUMSCII-Punct-09",
+      "os_role": "punctuation_or_operator"
+    },
+    {
+      "hex_code": "0x2A",
+      "unicode_fallback": "\ud809\udc0a",
+      "sumerian_transliteration": "PUNCT0A",
+      "glyph_name": "SUMSCII-Punct-0A",
+      "os_role": "punctuation_or_operator"
+    },
+    {
+      "hex_code": "0x2B",
+      "unicode_fallback": "\ud809\udc0b",
+      "sumerian_transliteration": "PUNCT0B",
+      "glyph_name": "SUMSCII-Punct-0B",
+      "os_role": "punctuation_or_operator"
+    },
+    {
+      "hex_code": "0x2C",
+      "unicode_fallback": "\ud809\udc0c",
+      "sumerian_transliteration": "PUNCT0C",
+      "glyph_name": "SUMSCII-Punct-0C",
+      "os_role": "punctuation_or_operator"
+    },
+    {
+      "hex_code": "0x2D",
+      "unicode_fallback": "\ud809\udc0d",
+      "sumerian_transliteration": "PUNCT0D",
+      "glyph_name": "SUMSCII-Punct-0D",
+      "os_role": "punctuation_or_operator"
+    },
+    {
+      "hex_code": "0x2E",
+      "unicode_fallback": "\ud809\udc0e",
+      "sumerian_transliteration": "PUNCT0E",
+      "glyph_name": "SUMSCII-Punct-0E",
+      "os_role": "punctuation_or_operator"
+    },
+    {
+      "hex_code": "0x2F",
+      "unicode_fallback": "\ud809\udc0f",
+      "sumerian_transliteration": "PUNCT0F",
+      "glyph_name": "SUMSCII-Punct-0F",
+      "os_role": "punctuation_or_operator"
+    },
+    {
+      "hex_code": "0x30",
+      "unicode_fallback": "\ud809\udc48",
+      "sumerian_transliteration": "0",
+      "glyph_name": "SUMSCII-Numeral-0",
+      "os_role": "numeral"
+    },
+    {
+      "hex_code": "0x31",
+      "unicode_fallback": "\ud809\udc49",
+      "sumerian_transliteration": "1",
+      "glyph_name": "SUMSCII-Numeral-1",
+      "os_role": "numeral"
+    },
+    {
+      "hex_code": "0x32",
+      "unicode_fallback": "\ud809\udc4a",
+      "sumerian_transliteration": "2",
+      "glyph_name": "SUMSCII-Numeral-2",
+      "os_role": "numeral"
+    },
+    {
+      "hex_code": "0x33",
+      "unicode_fallback": "\ud809\udc4b",
+      "sumerian_transliteration": "3",
+      "glyph_name": "SUMSCII-Numeral-3",
+      "os_role": "numeral"
+    },
+    {
+      "hex_code": "0x34",
+      "unicode_fallback": "\ud809\udc4c",
+      "sumerian_transliteration": "4",
+      "glyph_name": "SUMSCII-Numeral-4",
+      "os_role": "numeral"
+    },
+    {
+      "hex_code": "0x35",
+      "unicode_fallback": "\ud809\udc4d",
+      "sumerian_transliteration": "5",
+      "glyph_name": "SUMSCII-Numeral-5",
+      "os_role": "numeral"
+    },
+    {
+      "hex_code": "0x36",
+      "unicode_fallback": "\ud809\udc4e",
+      "sumerian_transliteration": "6",
+      "glyph_name": "SUMSCII-Numeral-6",
+      "os_role": "numeral"
+    },
+    {
+      "hex_code": "0x37",
+      "unicode_fallback": "\ud809\udc4f",
+      "sumerian_transliteration": "7",
+      "glyph_name": "SUMSCII-Numeral-7",
+      "os_role": "numeral"
+    },
+    {
+      "hex_code": "0x38",
+      "unicode_fallback": "\ud809\udc50",
+      "sumerian_transliteration": "8",
+      "glyph_name": "SUMSCII-Numeral-8",
+      "os_role": "numeral"
+    },
+    {
+      "hex_code": "0x39",
+      "unicode_fallback": "\ud809\udc51",
+      "sumerian_transliteration": "9",
+      "glyph_name": "SUMSCII-Numeral-9",
+      "os_role": "numeral"
+    },
+    {
+      "hex_code": "0x3A",
+      "unicode_fallback": "\ud809\udc60",
+      "sumerian_transliteration": "RESERVED3A",
+      "glyph_name": "SUMSCII-Reserved-00",
+      "os_role": "reserved_numeric_or_punctuation"
+    },
+    {
+      "hex_code": "0x3B",
+      "unicode_fallback": "\ud809\udc61",
+      "sumerian_transliteration": "RESERVED3B",
+      "glyph_name": "SUMSCII-Reserved-01",
+      "os_role": "reserved_numeric_or_punctuation"
+    },
+    {
+      "hex_code": "0x3C",
+      "unicode_fallback": "\ud809\udc62",
+      "sumerian_transliteration": "RESERVED3C",
+      "glyph_name": "SUMSCII-Reserved-02",
+      "os_role": "reserved_numeric_or_punctuation"
+    },
+    {
+      "hex_code": "0x3D",
+      "unicode_fallback": "\ud809\udc63",
+      "sumerian_transliteration": "RESERVED3D",
+      "glyph_name": "SUMSCII-Reserved-03",
+      "os_role": "reserved_numeric_or_punctuation"
+    },
+    {
+      "hex_code": "0x3E",
+      "unicode_fallback": "\ud809\udc64",
+      "sumerian_transliteration": "RESERVED3E",
+      "glyph_name": "SUMSCII-Reserved-04",
+      "os_role": "reserved_numeric_or_punctuation"
+    },
+    {
+      "hex_code": "0x3F",
+      "unicode_fallback": "\ud809\udc65",
+      "sumerian_transliteration": "RESERVED3F",
+      "glyph_name": "SUMSCII-Reserved-05",
+      "os_role": "reserved_numeric_or_punctuation"
+    },
+    {
+      "hex_code": "0x40",
+      "unicode_fallback": "\ud808\udc00",
+      "sumerian_transliteration": "CU000",
+      "glyph_name": "SUMSCII-Syllabogram-000",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x41",
+      "unicode_fallback": "\ud808\udc01",
+      "sumerian_transliteration": "CU001",
+      "glyph_name": "SUMSCII-Syllabogram-001",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x42",
+      "unicode_fallback": "\ud808\udc02",
+      "sumerian_transliteration": "CU002",
+      "glyph_name": "SUMSCII-Syllabogram-002",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x43",
+      "unicode_fallback": "\ud808\udc03",
+      "sumerian_transliteration": "CU003",
+      "glyph_name": "SUMSCII-Syllabogram-003",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x44",
+      "unicode_fallback": "\ud808\udc04",
+      "sumerian_transliteration": "CU004",
+      "glyph_name": "SUMSCII-Syllabogram-004",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x45",
+      "unicode_fallback": "\ud808\udc05",
+      "sumerian_transliteration": "CU005",
+      "glyph_name": "SUMSCII-Syllabogram-005",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x46",
+      "unicode_fallback": "\ud808\udc06",
+      "sumerian_transliteration": "CU006",
+      "glyph_name": "SUMSCII-Syllabogram-006",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x47",
+      "unicode_fallback": "\ud808\udc07",
+      "sumerian_transliteration": "CU007",
+      "glyph_name": "SUMSCII-Syllabogram-007",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x48",
+      "unicode_fallback": "\ud808\udc08",
+      "sumerian_transliteration": "CU008",
+      "glyph_name": "SUMSCII-Syllabogram-008",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x49",
+      "unicode_fallback": "\ud808\udc09",
+      "sumerian_transliteration": "CU009",
+      "glyph_name": "SUMSCII-Syllabogram-009",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x4A",
+      "unicode_fallback": "\ud808\udc0a",
+      "sumerian_transliteration": "CU00A",
+      "glyph_name": "SUMSCII-Syllabogram-00A",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x4B",
+      "unicode_fallback": "\ud808\udc0b",
+      "sumerian_transliteration": "CU00B",
+      "glyph_name": "SUMSCII-Syllabogram-00B",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x4C",
+      "unicode_fallback": "\ud808\udc0c",
+      "sumerian_transliteration": "CU00C",
+      "glyph_name": "SUMSCII-Syllabogram-00C",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x4D",
+      "unicode_fallback": "\ud808\udc0d",
+      "sumerian_transliteration": "CU00D",
+      "glyph_name": "SUMSCII-Syllabogram-00D",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x4E",
+      "unicode_fallback": "\ud808\udc0e",
+      "sumerian_transliteration": "CU00E",
+      "glyph_name": "SUMSCII-Syllabogram-00E",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x4F",
+      "unicode_fallback": "\ud808\udc0f",
+      "sumerian_transliteration": "CU00F",
+      "glyph_name": "SUMSCII-Syllabogram-00F",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x50",
+      "unicode_fallback": "\ud808\udc10",
+      "sumerian_transliteration": "CU010",
+      "glyph_name": "SUMSCII-Syllabogram-010",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x51",
+      "unicode_fallback": "\ud808\udc11",
+      "sumerian_transliteration": "CU011",
+      "glyph_name": "SUMSCII-Syllabogram-011",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x52",
+      "unicode_fallback": "\ud808\udc12",
+      "sumerian_transliteration": "CU012",
+      "glyph_name": "SUMSCII-Syllabogram-012",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x53",
+      "unicode_fallback": "\ud808\udc13",
+      "sumerian_transliteration": "CU013",
+      "glyph_name": "SUMSCII-Syllabogram-013",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x54",
+      "unicode_fallback": "\ud808\udc14",
+      "sumerian_transliteration": "CU014",
+      "glyph_name": "SUMSCII-Syllabogram-014",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x55",
+      "unicode_fallback": "\ud808\udc15",
+      "sumerian_transliteration": "CU015",
+      "glyph_name": "SUMSCII-Syllabogram-015",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x56",
+      "unicode_fallback": "\ud808\udc16",
+      "sumerian_transliteration": "CU016",
+      "glyph_name": "SUMSCII-Syllabogram-016",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x57",
+      "unicode_fallback": "\ud808\udc17",
+      "sumerian_transliteration": "CU017",
+      "glyph_name": "SUMSCII-Syllabogram-017",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x58",
+      "unicode_fallback": "\ud808\udc18",
+      "sumerian_transliteration": "CU018",
+      "glyph_name": "SUMSCII-Syllabogram-018",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x59",
+      "unicode_fallback": "\ud808\udc19",
+      "sumerian_transliteration": "CU019",
+      "glyph_name": "SUMSCII-Syllabogram-019",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x5A",
+      "unicode_fallback": "\ud808\udc1a",
+      "sumerian_transliteration": "CU01A",
+      "glyph_name": "SUMSCII-Syllabogram-01A",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x5B",
+      "unicode_fallback": "\ud808\udc1b",
+      "sumerian_transliteration": "CU01B",
+      "glyph_name": "SUMSCII-Syllabogram-01B",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x5C",
+      "unicode_fallback": "\ud808\udc1c",
+      "sumerian_transliteration": "CU01C",
+      "glyph_name": "SUMSCII-Syllabogram-01C",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x5D",
+      "unicode_fallback": "\ud808\udc1d",
+      "sumerian_transliteration": "CU01D",
+      "glyph_name": "SUMSCII-Syllabogram-01D",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x5E",
+      "unicode_fallback": "\ud808\udc1e",
+      "sumerian_transliteration": "CU01E",
+      "glyph_name": "SUMSCII-Syllabogram-01E",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x5F",
+      "unicode_fallback": "\ud808\udc1f",
+      "sumerian_transliteration": "CU01F",
+      "glyph_name": "SUMSCII-Syllabogram-01F",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x60",
+      "unicode_fallback": "\ud808\udc20",
+      "sumerian_transliteration": "CU020",
+      "glyph_name": "SUMSCII-Syllabogram-020",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x61",
+      "unicode_fallback": "\ud808\udc21",
+      "sumerian_transliteration": "CU021",
+      "glyph_name": "SUMSCII-Syllabogram-021",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x62",
+      "unicode_fallback": "\ud808\udc22",
+      "sumerian_transliteration": "CU022",
+      "glyph_name": "SUMSCII-Syllabogram-022",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x63",
+      "unicode_fallback": "\ud808\udc23",
+      "sumerian_transliteration": "CU023",
+      "glyph_name": "SUMSCII-Syllabogram-023",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x64",
+      "unicode_fallback": "\ud808\udc24",
+      "sumerian_transliteration": "CU024",
+      "glyph_name": "SUMSCII-Syllabogram-024",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x65",
+      "unicode_fallback": "\ud808\udc25",
+      "sumerian_transliteration": "CU025",
+      "glyph_name": "SUMSCII-Syllabogram-025",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x66",
+      "unicode_fallback": "\ud808\udc26",
+      "sumerian_transliteration": "CU026",
+      "glyph_name": "SUMSCII-Syllabogram-026",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x67",
+      "unicode_fallback": "\ud808\udc27",
+      "sumerian_transliteration": "CU027",
+      "glyph_name": "SUMSCII-Syllabogram-027",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x68",
+      "unicode_fallback": "\ud808\udc28",
+      "sumerian_transliteration": "CU028",
+      "glyph_name": "SUMSCII-Syllabogram-028",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x69",
+      "unicode_fallback": "\ud808\udc29",
+      "sumerian_transliteration": "CU029",
+      "glyph_name": "SUMSCII-Syllabogram-029",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x6A",
+      "unicode_fallback": "\ud808\udc2a",
+      "sumerian_transliteration": "CU02A",
+      "glyph_name": "SUMSCII-Syllabogram-02A",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x6B",
+      "unicode_fallback": "\ud808\udc2b",
+      "sumerian_transliteration": "CU02B",
+      "glyph_name": "SUMSCII-Syllabogram-02B",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x6C",
+      "unicode_fallback": "\ud808\udc2c",
+      "sumerian_transliteration": "CU02C",
+      "glyph_name": "SUMSCII-Syllabogram-02C",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x6D",
+      "unicode_fallback": "\ud808\udc2d",
+      "sumerian_transliteration": "CU02D",
+      "glyph_name": "SUMSCII-Syllabogram-02D",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x6E",
+      "unicode_fallback": "\ud808\udc2e",
+      "sumerian_transliteration": "CU02E",
+      "glyph_name": "SUMSCII-Syllabogram-02E",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x6F",
+      "unicode_fallback": "\ud808\udc2f",
+      "sumerian_transliteration": "CU02F",
+      "glyph_name": "SUMSCII-Syllabogram-02F",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x70",
+      "unicode_fallback": "\ud808\udc30",
+      "sumerian_transliteration": "CU030",
+      "glyph_name": "SUMSCII-Syllabogram-030",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x71",
+      "unicode_fallback": "\ud808\udc31",
+      "sumerian_transliteration": "CU031",
+      "glyph_name": "SUMSCII-Syllabogram-031",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x72",
+      "unicode_fallback": "\ud808\udc32",
+      "sumerian_transliteration": "CU032",
+      "glyph_name": "SUMSCII-Syllabogram-032",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x73",
+      "unicode_fallback": "\ud808\udc33",
+      "sumerian_transliteration": "CU033",
+      "glyph_name": "SUMSCII-Syllabogram-033",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x74",
+      "unicode_fallback": "\ud808\udc34",
+      "sumerian_transliteration": "CU034",
+      "glyph_name": "SUMSCII-Syllabogram-034",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x75",
+      "unicode_fallback": "\ud808\udc35",
+      "sumerian_transliteration": "CU035",
+      "glyph_name": "SUMSCII-Syllabogram-035",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x76",
+      "unicode_fallback": "\ud808\udc36",
+      "sumerian_transliteration": "CU036",
+      "glyph_name": "SUMSCII-Syllabogram-036",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x77",
+      "unicode_fallback": "\ud808\udc37",
+      "sumerian_transliteration": "CU037",
+      "glyph_name": "SUMSCII-Syllabogram-037",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x78",
+      "unicode_fallback": "\ud808\udc38",
+      "sumerian_transliteration": "CU038",
+      "glyph_name": "SUMSCII-Syllabogram-038",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x79",
+      "unicode_fallback": "\ud808\udc39",
+      "sumerian_transliteration": "CU039",
+      "glyph_name": "SUMSCII-Syllabogram-039",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x7A",
+      "unicode_fallback": "\ud808\udc3a",
+      "sumerian_transliteration": "CU03A",
+      "glyph_name": "SUMSCII-Syllabogram-03A",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x7B",
+      "unicode_fallback": "\ud808\udc3b",
+      "sumerian_transliteration": "CU03B",
+      "glyph_name": "SUMSCII-Syllabogram-03B",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x7C",
+      "unicode_fallback": "\ud808\udc3c",
+      "sumerian_transliteration": "CU03C",
+      "glyph_name": "SUMSCII-Syllabogram-03C",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x7D",
+      "unicode_fallback": "\ud808\udc3d",
+      "sumerian_transliteration": "CU03D",
+      "glyph_name": "SUMSCII-Syllabogram-03D",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x7E",
+      "unicode_fallback": "\ud808\udc3e",
+      "sumerian_transliteration": "CU03E",
+      "glyph_name": "SUMSCII-Syllabogram-03E",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x7F",
+      "unicode_fallback": "\ud808\udc3f",
+      "sumerian_transliteration": "CU03F",
+      "glyph_name": "SUMSCII-Syllabogram-03F",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x80",
+      "unicode_fallback": "\ud808\udc40",
+      "sumerian_transliteration": "CU040",
+      "glyph_name": "SUMSCII-Syllabogram-040",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x81",
+      "unicode_fallback": "\ud808\udc41",
+      "sumerian_transliteration": "CU041",
+      "glyph_name": "SUMSCII-Syllabogram-041",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x82",
+      "unicode_fallback": "\ud808\udc42",
+      "sumerian_transliteration": "CU042",
+      "glyph_name": "SUMSCII-Syllabogram-042",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x83",
+      "unicode_fallback": "\ud808\udc43",
+      "sumerian_transliteration": "CU043",
+      "glyph_name": "SUMSCII-Syllabogram-043",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x84",
+      "unicode_fallback": "\ud808\udc44",
+      "sumerian_transliteration": "CU044",
+      "glyph_name": "SUMSCII-Syllabogram-044",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x85",
+      "unicode_fallback": "\ud808\udc45",
+      "sumerian_transliteration": "CU045",
+      "glyph_name": "SUMSCII-Syllabogram-045",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x86",
+      "unicode_fallback": "\ud808\udc46",
+      "sumerian_transliteration": "CU046",
+      "glyph_name": "SUMSCII-Syllabogram-046",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x87",
+      "unicode_fallback": "\ud808\udc47",
+      "sumerian_transliteration": "CU047",
+      "glyph_name": "SUMSCII-Syllabogram-047",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x88",
+      "unicode_fallback": "\ud808\udc48",
+      "sumerian_transliteration": "CU048",
+      "glyph_name": "SUMSCII-Syllabogram-048",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x89",
+      "unicode_fallback": "\ud808\udc49",
+      "sumerian_transliteration": "CU049",
+      "glyph_name": "SUMSCII-Syllabogram-049",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x8A",
+      "unicode_fallback": "\ud808\udc4a",
+      "sumerian_transliteration": "CU04A",
+      "glyph_name": "SUMSCII-Syllabogram-04A",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x8B",
+      "unicode_fallback": "\ud808\udc4b",
+      "sumerian_transliteration": "CU04B",
+      "glyph_name": "SUMSCII-Syllabogram-04B",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x8C",
+      "unicode_fallback": "\ud808\udc4c",
+      "sumerian_transliteration": "CU04C",
+      "glyph_name": "SUMSCII-Syllabogram-04C",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x8D",
+      "unicode_fallback": "\ud808\udc4d",
+      "sumerian_transliteration": "CU04D",
+      "glyph_name": "SUMSCII-Syllabogram-04D",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x8E",
+      "unicode_fallback": "\ud808\udc4e",
+      "sumerian_transliteration": "CU04E",
+      "glyph_name": "SUMSCII-Syllabogram-04E",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x8F",
+      "unicode_fallback": "\ud808\udc4f",
+      "sumerian_transliteration": "CU04F",
+      "glyph_name": "SUMSCII-Syllabogram-04F",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x90",
+      "unicode_fallback": "\ud808\udc50",
+      "sumerian_transliteration": "CU050",
+      "glyph_name": "SUMSCII-Syllabogram-050",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x91",
+      "unicode_fallback": "\ud808\udc51",
+      "sumerian_transliteration": "CU051",
+      "glyph_name": "SUMSCII-Syllabogram-051",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x92",
+      "unicode_fallback": "\ud808\udc52",
+      "sumerian_transliteration": "CU052",
+      "glyph_name": "SUMSCII-Syllabogram-052",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x93",
+      "unicode_fallback": "\ud808\udc53",
+      "sumerian_transliteration": "CU053",
+      "glyph_name": "SUMSCII-Syllabogram-053",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x94",
+      "unicode_fallback": "\ud808\udc54",
+      "sumerian_transliteration": "CU054",
+      "glyph_name": "SUMSCII-Syllabogram-054",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x95",
+      "unicode_fallback": "\ud808\udc55",
+      "sumerian_transliteration": "CU055",
+      "glyph_name": "SUMSCII-Syllabogram-055",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x96",
+      "unicode_fallback": "\ud808\udc56",
+      "sumerian_transliteration": "CU056",
+      "glyph_name": "SUMSCII-Syllabogram-056",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x97",
+      "unicode_fallback": "\ud808\udc57",
+      "sumerian_transliteration": "CU057",
+      "glyph_name": "SUMSCII-Syllabogram-057",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x98",
+      "unicode_fallback": "\ud808\udc58",
+      "sumerian_transliteration": "CU058",
+      "glyph_name": "SUMSCII-Syllabogram-058",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x99",
+      "unicode_fallback": "\ud808\udc59",
+      "sumerian_transliteration": "CU059",
+      "glyph_name": "SUMSCII-Syllabogram-059",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x9A",
+      "unicode_fallback": "\ud808\udc5a",
+      "sumerian_transliteration": "CU05A",
+      "glyph_name": "SUMSCII-Syllabogram-05A",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x9B",
+      "unicode_fallback": "\ud808\udc5b",
+      "sumerian_transliteration": "CU05B",
+      "glyph_name": "SUMSCII-Syllabogram-05B",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x9C",
+      "unicode_fallback": "\ud808\udc5c",
+      "sumerian_transliteration": "CU05C",
+      "glyph_name": "SUMSCII-Syllabogram-05C",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x9D",
+      "unicode_fallback": "\ud808\udc5d",
+      "sumerian_transliteration": "CU05D",
+      "glyph_name": "SUMSCII-Syllabogram-05D",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x9E",
+      "unicode_fallback": "\ud808\udc5e",
+      "sumerian_transliteration": "CU05E",
+      "glyph_name": "SUMSCII-Syllabogram-05E",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0x9F",
+      "unicode_fallback": "\ud808\udc5f",
+      "sumerian_transliteration": "CU05F",
+      "glyph_name": "SUMSCII-Syllabogram-05F",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xA0",
+      "unicode_fallback": "\ud808\udc60",
+      "sumerian_transliteration": "CU060",
+      "glyph_name": "SUMSCII-Syllabogram-060",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xA1",
+      "unicode_fallback": "\ud808\udc61",
+      "sumerian_transliteration": "CU061",
+      "glyph_name": "SUMSCII-Syllabogram-061",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xA2",
+      "unicode_fallback": "\ud808\udc62",
+      "sumerian_transliteration": "CU062",
+      "glyph_name": "SUMSCII-Syllabogram-062",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xA3",
+      "unicode_fallback": "\ud808\udc63",
+      "sumerian_transliteration": "CU063",
+      "glyph_name": "SUMSCII-Syllabogram-063",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xA4",
+      "unicode_fallback": "\ud808\udc64",
+      "sumerian_transliteration": "CU064",
+      "glyph_name": "SUMSCII-Syllabogram-064",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xA5",
+      "unicode_fallback": "\ud808\udc65",
+      "sumerian_transliteration": "CU065",
+      "glyph_name": "SUMSCII-Syllabogram-065",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xA6",
+      "unicode_fallback": "\ud808\udc66",
+      "sumerian_transliteration": "CU066",
+      "glyph_name": "SUMSCII-Syllabogram-066",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xA7",
+      "unicode_fallback": "\ud808\udc67",
+      "sumerian_transliteration": "CU067",
+      "glyph_name": "SUMSCII-Syllabogram-067",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xA8",
+      "unicode_fallback": "\ud808\udc68",
+      "sumerian_transliteration": "CU068",
+      "glyph_name": "SUMSCII-Syllabogram-068",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xA9",
+      "unicode_fallback": "\ud808\udc69",
+      "sumerian_transliteration": "CU069",
+      "glyph_name": "SUMSCII-Syllabogram-069",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xAA",
+      "unicode_fallback": "\ud808\udc6a",
+      "sumerian_transliteration": "CU06A",
+      "glyph_name": "SUMSCII-Syllabogram-06A",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xAB",
+      "unicode_fallback": "\ud808\udc6b",
+      "sumerian_transliteration": "CU06B",
+      "glyph_name": "SUMSCII-Syllabogram-06B",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xAC",
+      "unicode_fallback": "\ud808\udc6c",
+      "sumerian_transliteration": "CU06C",
+      "glyph_name": "SUMSCII-Syllabogram-06C",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xAD",
+      "unicode_fallback": "\ud808\udc6d",
+      "sumerian_transliteration": "CU06D",
+      "glyph_name": "SUMSCII-Syllabogram-06D",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xAE",
+      "unicode_fallback": "\ud808\udc6e",
+      "sumerian_transliteration": "CU06E",
+      "glyph_name": "SUMSCII-Syllabogram-06E",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xAF",
+      "unicode_fallback": "\ud808\udc6f",
+      "sumerian_transliteration": "CU06F",
+      "glyph_name": "SUMSCII-Syllabogram-06F",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xB0",
+      "unicode_fallback": "\ud808\udc70",
+      "sumerian_transliteration": "CU070",
+      "glyph_name": "SUMSCII-Syllabogram-070",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xB1",
+      "unicode_fallback": "\ud808\udc71",
+      "sumerian_transliteration": "CU071",
+      "glyph_name": "SUMSCII-Syllabogram-071",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xB2",
+      "unicode_fallback": "\ud808\udc72",
+      "sumerian_transliteration": "CU072",
+      "glyph_name": "SUMSCII-Syllabogram-072",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xB3",
+      "unicode_fallback": "\ud808\udc73",
+      "sumerian_transliteration": "CU073",
+      "glyph_name": "SUMSCII-Syllabogram-073",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xB4",
+      "unicode_fallback": "\ud808\udc74",
+      "sumerian_transliteration": "CU074",
+      "glyph_name": "SUMSCII-Syllabogram-074",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xB5",
+      "unicode_fallback": "\ud808\udc75",
+      "sumerian_transliteration": "CU075",
+      "glyph_name": "SUMSCII-Syllabogram-075",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xB6",
+      "unicode_fallback": "\ud808\udc76",
+      "sumerian_transliteration": "CU076",
+      "glyph_name": "SUMSCII-Syllabogram-076",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xB7",
+      "unicode_fallback": "\ud808\udc77",
+      "sumerian_transliteration": "CU077",
+      "glyph_name": "SUMSCII-Syllabogram-077",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xB8",
+      "unicode_fallback": "\ud808\udc78",
+      "sumerian_transliteration": "CU078",
+      "glyph_name": "SUMSCII-Syllabogram-078",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xB9",
+      "unicode_fallback": "\ud808\udc79",
+      "sumerian_transliteration": "CU079",
+      "glyph_name": "SUMSCII-Syllabogram-079",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xBA",
+      "unicode_fallback": "\ud808\udc7a",
+      "sumerian_transliteration": "CU07A",
+      "glyph_name": "SUMSCII-Syllabogram-07A",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xBB",
+      "unicode_fallback": "\ud808\udc7b",
+      "sumerian_transliteration": "CU07B",
+      "glyph_name": "SUMSCII-Syllabogram-07B",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xBC",
+      "unicode_fallback": "\ud808\udc7c",
+      "sumerian_transliteration": "CU07C",
+      "glyph_name": "SUMSCII-Syllabogram-07C",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xBD",
+      "unicode_fallback": "\ud808\udc7d",
+      "sumerian_transliteration": "CU07D",
+      "glyph_name": "SUMSCII-Syllabogram-07D",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xBE",
+      "unicode_fallback": "\ud808\udc7e",
+      "sumerian_transliteration": "CU07E",
+      "glyph_name": "SUMSCII-Syllabogram-07E",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xBF",
+      "unicode_fallback": "\ud808\udc7f",
+      "sumerian_transliteration": "CU07F",
+      "glyph_name": "SUMSCII-Syllabogram-07F",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xC0",
+      "unicode_fallback": "\ud808\udc80",
+      "sumerian_transliteration": "CU080",
+      "glyph_name": "SUMSCII-Syllabogram-080",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xC1",
+      "unicode_fallback": "\ud808\udc81",
+      "sumerian_transliteration": "CU081",
+      "glyph_name": "SUMSCII-Syllabogram-081",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xC2",
+      "unicode_fallback": "\ud808\udc82",
+      "sumerian_transliteration": "CU082",
+      "glyph_name": "SUMSCII-Syllabogram-082",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xC3",
+      "unicode_fallback": "\ud808\udc83",
+      "sumerian_transliteration": "CU083",
+      "glyph_name": "SUMSCII-Syllabogram-083",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xC4",
+      "unicode_fallback": "\ud808\udc84",
+      "sumerian_transliteration": "CU084",
+      "glyph_name": "SUMSCII-Syllabogram-084",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xC5",
+      "unicode_fallback": "\ud808\udc85",
+      "sumerian_transliteration": "CU085",
+      "glyph_name": "SUMSCII-Syllabogram-085",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xC6",
+      "unicode_fallback": "\ud808\udc86",
+      "sumerian_transliteration": "CU086",
+      "glyph_name": "SUMSCII-Syllabogram-086",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xC7",
+      "unicode_fallback": "\ud808\udc87",
+      "sumerian_transliteration": "CU087",
+      "glyph_name": "SUMSCII-Syllabogram-087",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xC8",
+      "unicode_fallback": "\ud808\udc88",
+      "sumerian_transliteration": "CU088",
+      "glyph_name": "SUMSCII-Syllabogram-088",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xC9",
+      "unicode_fallback": "\ud808\udc89",
+      "sumerian_transliteration": "CU089",
+      "glyph_name": "SUMSCII-Syllabogram-089",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xCA",
+      "unicode_fallback": "\ud808\udc8a",
+      "sumerian_transliteration": "CU08A",
+      "glyph_name": "SUMSCII-Syllabogram-08A",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xCB",
+      "unicode_fallback": "\ud808\udc8b",
+      "sumerian_transliteration": "CU08B",
+      "glyph_name": "SUMSCII-Syllabogram-08B",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xCC",
+      "unicode_fallback": "\ud808\udc8c",
+      "sumerian_transliteration": "CU08C",
+      "glyph_name": "SUMSCII-Syllabogram-08C",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xCD",
+      "unicode_fallback": "\ud808\udc8d",
+      "sumerian_transliteration": "CU08D",
+      "glyph_name": "SUMSCII-Syllabogram-08D",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xCE",
+      "unicode_fallback": "\ud808\udc8e",
+      "sumerian_transliteration": "CU08E",
+      "glyph_name": "SUMSCII-Syllabogram-08E",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xCF",
+      "unicode_fallback": "\ud808\udc8f",
+      "sumerian_transliteration": "CU08F",
+      "glyph_name": "SUMSCII-Syllabogram-08F",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xD0",
+      "unicode_fallback": "\ud808\udc90",
+      "sumerian_transliteration": "CU090",
+      "glyph_name": "SUMSCII-Syllabogram-090",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xD1",
+      "unicode_fallback": "\ud808\udc91",
+      "sumerian_transliteration": "CU091",
+      "glyph_name": "SUMSCII-Syllabogram-091",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xD2",
+      "unicode_fallback": "\ud808\udc92",
+      "sumerian_transliteration": "CU092",
+      "glyph_name": "SUMSCII-Syllabogram-092",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xD3",
+      "unicode_fallback": "\ud808\udc93",
+      "sumerian_transliteration": "CU093",
+      "glyph_name": "SUMSCII-Syllabogram-093",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xD4",
+      "unicode_fallback": "\ud808\udc94",
+      "sumerian_transliteration": "CU094",
+      "glyph_name": "SUMSCII-Syllabogram-094",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xD5",
+      "unicode_fallback": "\ud808\udc95",
+      "sumerian_transliteration": "CU095",
+      "glyph_name": "SUMSCII-Syllabogram-095",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xD6",
+      "unicode_fallback": "\ud808\udc96",
+      "sumerian_transliteration": "CU096",
+      "glyph_name": "SUMSCII-Syllabogram-096",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xD7",
+      "unicode_fallback": "\ud808\udc97",
+      "sumerian_transliteration": "CU097",
+      "glyph_name": "SUMSCII-Syllabogram-097",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xD8",
+      "unicode_fallback": "\ud808\udc98",
+      "sumerian_transliteration": "CU098",
+      "glyph_name": "SUMSCII-Syllabogram-098",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xD9",
+      "unicode_fallback": "\ud808\udc99",
+      "sumerian_transliteration": "CU099",
+      "glyph_name": "SUMSCII-Syllabogram-099",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xDA",
+      "unicode_fallback": "\ud808\udc9a",
+      "sumerian_transliteration": "CU09A",
+      "glyph_name": "SUMSCII-Syllabogram-09A",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xDB",
+      "unicode_fallback": "\ud808\udc9b",
+      "sumerian_transliteration": "CU09B",
+      "glyph_name": "SUMSCII-Syllabogram-09B",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xDC",
+      "unicode_fallback": "\ud808\udc9c",
+      "sumerian_transliteration": "CU09C",
+      "glyph_name": "SUMSCII-Syllabogram-09C",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xDD",
+      "unicode_fallback": "\ud808\udc9d",
+      "sumerian_transliteration": "CU09D",
+      "glyph_name": "SUMSCII-Syllabogram-09D",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xDE",
+      "unicode_fallback": "\ud808\udc9e",
+      "sumerian_transliteration": "CU09E",
+      "glyph_name": "SUMSCII-Syllabogram-09E",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xDF",
+      "unicode_fallback": "\ud808\udc9f",
+      "sumerian_transliteration": "CU09F",
+      "glyph_name": "SUMSCII-Syllabogram-09F",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xE0",
+      "unicode_fallback": "\ud808\udca0",
+      "sumerian_transliteration": "CU0A0",
+      "glyph_name": "SUMSCII-Syllabogram-0A0",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xE1",
+      "unicode_fallback": "\ud808\udca1",
+      "sumerian_transliteration": "CU0A1",
+      "glyph_name": "SUMSCII-Syllabogram-0A1",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xE2",
+      "unicode_fallback": "\ud808\udca2",
+      "sumerian_transliteration": "CU0A2",
+      "glyph_name": "SUMSCII-Syllabogram-0A2",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xE3",
+      "unicode_fallback": "\ud808\udca3",
+      "sumerian_transliteration": "CU0A3",
+      "glyph_name": "SUMSCII-Syllabogram-0A3",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xE4",
+      "unicode_fallback": "\ud808\udca4",
+      "sumerian_transliteration": "CU0A4",
+      "glyph_name": "SUMSCII-Syllabogram-0A4",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xE5",
+      "unicode_fallback": "\ud808\udca5",
+      "sumerian_transliteration": "CU0A5",
+      "glyph_name": "SUMSCII-Syllabogram-0A5",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xE6",
+      "unicode_fallback": "\ud808\udca6",
+      "sumerian_transliteration": "CU0A6",
+      "glyph_name": "SUMSCII-Syllabogram-0A6",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xE7",
+      "unicode_fallback": "\ud808\udca7",
+      "sumerian_transliteration": "CU0A7",
+      "glyph_name": "SUMSCII-Syllabogram-0A7",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xE8",
+      "unicode_fallback": "\ud808\udca8",
+      "sumerian_transliteration": "CU0A8",
+      "glyph_name": "SUMSCII-Syllabogram-0A8",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xE9",
+      "unicode_fallback": "\ud808\udca9",
+      "sumerian_transliteration": "CU0A9",
+      "glyph_name": "SUMSCII-Syllabogram-0A9",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xEA",
+      "unicode_fallback": "\ud808\udcaa",
+      "sumerian_transliteration": "CU0AA",
+      "glyph_name": "SUMSCII-Syllabogram-0AA",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xEB",
+      "unicode_fallback": "\ud808\udcab",
+      "sumerian_transliteration": "CU0AB",
+      "glyph_name": "SUMSCII-Syllabogram-0AB",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xEC",
+      "unicode_fallback": "\ud808\udcac",
+      "sumerian_transliteration": "CU0AC",
+      "glyph_name": "SUMSCII-Syllabogram-0AC",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xED",
+      "unicode_fallback": "\ud808\udcad",
+      "sumerian_transliteration": "CU0AD",
+      "glyph_name": "SUMSCII-Syllabogram-0AD",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xEE",
+      "unicode_fallback": "\ud808\udcae",
+      "sumerian_transliteration": "CU0AE",
+      "glyph_name": "SUMSCII-Syllabogram-0AE",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xEF",
+      "unicode_fallback": "\ud808\udcaf",
+      "sumerian_transliteration": "CU0AF",
+      "glyph_name": "SUMSCII-Syllabogram-0AF",
+      "os_role": "sumerian_syllabogram_or_logogram"
+    },
+    {
+      "hex_code": "0xF0",
+      "unicode_fallback": "\ud809\udd00",
+      "sumerian_transliteration": "SYS00",
+      "glyph_name": "SUMSCII-System-00",
+      "os_role": "system_or_box_drawing"
+    },
+    {
+      "hex_code": "0xF1",
+      "unicode_fallback": "\ud809\udd01",
+      "sumerian_transliteration": "SYS01",
+      "glyph_name": "SUMSCII-System-01",
+      "os_role": "system_or_box_drawing"
+    },
+    {
+      "hex_code": "0xF2",
+      "unicode_fallback": "\ud809\udd02",
+      "sumerian_transliteration": "SYS02",
+      "glyph_name": "SUMSCII-System-02",
+      "os_role": "system_or_box_drawing"
+    },
+    {
+      "hex_code": "0xF3",
+      "unicode_fallback": "\ud809\udd03",
+      "sumerian_transliteration": "SYS03",
+      "glyph_name": "SUMSCII-System-03",
+      "os_role": "system_or_box_drawing"
+    },
+    {
+      "hex_code": "0xF4",
+      "unicode_fallback": "\ud809\udd04",
+      "sumerian_transliteration": "SYS04",
+      "glyph_name": "SUMSCII-System-04",
+      "os_role": "system_or_box_drawing"
+    },
+    {
+      "hex_code": "0xF5",
+      "unicode_fallback": "\ud809\udd05",
+      "sumerian_transliteration": "SYS05",
+      "glyph_name": "SUMSCII-System-05",
+      "os_role": "system_or_box_drawing"
+    },
+    {
+      "hex_code": "0xF6",
+      "unicode_fallback": "\ud809\udd06",
+      "sumerian_transliteration": "SYS06",
+      "glyph_name": "SUMSCII-System-06",
+      "os_role": "system_or_box_drawing"
+    },
+    {
+      "hex_code": "0xF7",
+      "unicode_fallback": "\ud809\udd07",
+      "sumerian_transliteration": "SYS07",
+      "glyph_name": "SUMSCII-System-07",
+      "os_role": "system_or_box_drawing"
+    },
+    {
+      "hex_code": "0xF8",
+      "unicode_fallback": "\ud809\udd08",
+      "sumerian_transliteration": "SYS08",
+      "glyph_name": "SUMSCII-System-08",
+      "os_role": "system_or_box_drawing"
+    },
+    {
+      "hex_code": "0xF9",
+      "unicode_fallback": "\ud809\udd09",
+      "sumerian_transliteration": "SYS09",
+      "glyph_name": "SUMSCII-System-09",
+      "os_role": "system_or_box_drawing"
+    },
+    {
+      "hex_code": "0xFA",
+      "unicode_fallback": "\ud809\udd0a",
+      "sumerian_transliteration": "SYS0A",
+      "glyph_name": "SUMSCII-System-0A",
+      "os_role": "system_or_box_drawing"
+    },
+    {
+      "hex_code": "0xFB",
+      "unicode_fallback": "\ud809\udd0b",
+      "sumerian_transliteration": "SYS0B",
+      "glyph_name": "SUMSCII-System-0B",
+      "os_role": "system_or_box_drawing"
+    },
+    {
+      "hex_code": "0xFC",
+      "unicode_fallback": "\ud809\udd0c",
+      "sumerian_transliteration": "SYS0C",
+      "glyph_name": "SUMSCII-System-0C",
+      "os_role": "system_or_box_drawing"
+    },
+    {
+      "hex_code": "0xFD",
+      "unicode_fallback": "\ud809\udd0d",
+      "sumerian_transliteration": "SYS0D",
+      "glyph_name": "SUMSCII-System-0D",
+      "os_role": "system_or_box_drawing"
+    },
+    {
+      "hex_code": "0xFE",
+      "unicode_fallback": "\ud809\udd0e",
+      "sumerian_transliteration": "SYS0E",
+      "glyph_name": "SUMSCII-System-0E",
+      "os_role": "system_or_box_drawing"
+    },
+    {
+      "hex_code": "0xFF",
+      "unicode_fallback": "\ud809\udd0f",
+      "sumerian_transliteration": "SYS0F",
+      "glyph_name": "SUMSCII-System-0F",
+      "os_role": "system_or_box_drawing"
+    }
+  ]
+}
